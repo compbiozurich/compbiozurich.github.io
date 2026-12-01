@@ -4,10 +4,9 @@ title: FAIR Data Standards and AI, Methods and Training in Bioinformatics
 description: BIO390 UZH HS26 - Introduction to Bioinformatics</br>08:00-09:45 @ UZH Irchel Y-03G-85
 date: 2026-12-01
 authors:
-pdf_file_name: 
 links:
-
   - '[2026 Lecture Slides (html)](https://geertvangeest.github.io/lecture-uzh-compbio/slides.html)'
+  - '[2026 Lecture Slides (PDF)](https://raw.githubusercontent.com/compbiozurich/UZH-BIO390/main/course-material/2026-12-01___Geert-van-Geest__FAIR-data,-reproducible-analyses-and AI__BIO390-HS26-lecture-11)'
   - '[SIB Training Group](https://sib.swiss/training-group)'
   - '[Personal homepage](https://geertvangeest.github.io)'
 ---
