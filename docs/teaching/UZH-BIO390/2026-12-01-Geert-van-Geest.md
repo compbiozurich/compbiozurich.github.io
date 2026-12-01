@@ -6,7 +6,7 @@ date: 2026-12-01
 authors:
 links:
   - '[2026 Lecture Slides (html)](https://geertvangeest.github.io/lecture-uzh-compbio/slides.html)'
-  - '[2026 Lecture Slides (PDF)](https://raw.githubusercontent.com/compbiozurich/UZH-BIO390/main/course-material/2026-12-01___Geert-van-Geest__FAIR-data,-reproducible-analyses-and AI__BIO390-HS26-lecture-11)'
+  - '[2026 Lecture Slides (PDF)](https://raw.githubusercontent.com/compbiozurich/UZH-BIO390/main/course-material/2026-12-01___Geert-van-Geest__FAIR-data,-reproducible-analyses-and AI__BIO390-HS26-lecture-11.pdf)'
   - '[SIB Training Group](https://sib.swiss/training-group)'
   - '[Personal homepage](https://geertvangeest.github.io)'
 ---
