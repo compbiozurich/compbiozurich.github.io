@@ -28,3 +28,11 @@ and interpret results, bringing new opportunities but also new risks to rigour a
 understanding. We close by reflecting on the skills a bioinformatician needs in
 this ever-evolving landscape, and on how training can help researchers to perform
 solid and innovative bioinformatics analyses.
+
+#### Learning outcomes:
+
+* Explain the FAIR principles and give examples of how SIB/ELIXIR resources implement them
+* Argue why FAIR, well-annotated data is a prerequisite for reusing data and building useful AI models
+* Describe the main building blocks of a reproducible analysis (code, environment, workflow, data)
+* Explain what an LLM, an agent and an MCP server are, and how they connect to databases
+* Assess opportunities and risks of using AI to write code and interpret results

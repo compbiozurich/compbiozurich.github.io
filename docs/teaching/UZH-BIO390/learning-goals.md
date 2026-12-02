@@ -65,6 +65,17 @@ This page indicates some of the learning goals, as emphasised by the different l
     - importance of classifications, ontologies
     - some ontologies and their use (NCIt, UBERON, ICD-O, GO, PO)
 
+## FAIR Data and AI
+
+* Explain the FAIR principles and give examples of how SIB/ELIXIR resources implement them
+* Argue why FAIR, well-annotated data is a prerequisite for reusing data and building useful AI models
+* Describe the main building blocks of a reproducible analysis (code, environment, workflow, data)
+* Explain what an LLM, an agent and an MCP server are, and how they connect to databases
+* Assess opportunities and risks of using AI to write code and interpret results
+
+
+
+
 ### Some Q & A (thanks to the providers of these questions)
 
 * _Progenetix use case_: In comparative genomic hybridization, in the case of an high
