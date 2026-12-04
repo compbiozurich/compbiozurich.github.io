@@ -1,13 +1,13 @@
 site_name: 'CompbioZurich'
 site_description: 'Computational Biology & Bioinformatics in the Zürich Area'
 site_author: Michael Baudis
-copyright: '&copy; 2023 Michael Baudis'
+copyright: '&copy; 2026 Michael Baudis'
 repo_name: 'compbiozurich.github.io'
 
 repo_url: https://github.com/compbiozurich/compbiozurich.github.io
 edit_uri: edit/main/docs/
 
-this_year: 2023
+this_year: 2026
 
 ###############################################################################
 
