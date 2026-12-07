@@ -7,7 +7,7 @@ authors:
 date: 2026-12-08
 pdf_file_name: 
 links:  # one or more formatted Markdown or HTML links - single quoted ...
-  - '[2025 slides "Genomic Privacy"](https://raw.githubusercontent.com/compbiozurich/UZH-BIO390/main/course-material/2025-12-09___Michael-Baudis__Genomic-data-and-Privacy__UZH-BIO390-HS25-lecture-13.pdf)'
+  - '[2026 slides "Genomic Privacy"](https://docs.baudisgroup.org/pdf/2026-12-08___Michael-Baudis__Genomic-data-and-Privacy__UZH-BIO390-HS25-lecture-13.pdf)'
   - '[2022 lecture recording](https://uzh.mediaspace.cast.switch.ch/media/Introduction+to+Bioinformatics/0_nbvsl9bm)'
   - '[BaudisGroup @ UZH](https://baudisgroup.org)'
 ---
