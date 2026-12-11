@@ -108,7 +108,7 @@ just because of higher likelihood?
       `(DATA - Progenetix' Beacon API - pgxRpi API - R analysis environment`.
 
 
-## Regulatory Genomics and Epigenomics
+#<!-- # Regulatory Genomics and Epigenomics
 
 * secondary/tertiary human genome structure
 * functional genome content
@@ -118,7 +118,7 @@ just because of higher likelihood?
 * read mapping
 * peak calling
 * sequence compression algorithms
-
+ -->
 
 ## Metagenomics
 
@@ -141,8 +141,16 @@ just because of higher likelihood?
 * protein quantification
 * MassSpec similarity queries
 
+## Regulatory Sequence Evolution
 
-## Biological Networks
+* Explain how regulator sequence space can be represented as genotypes connected by permitted mutations.
+* Distinguish genotype, expression/phenotype, and fitness and explain why a sequence-to-expression map is not itself a fitness landscape.
+* Identify local and global fitness optima and determine whether a mutational path is accessible under a strictly fitness-increasing adaptive-walk model.
+* Explain how the fitness effect of the same regulatory mutation can change across environments. 
+* Explain how genetic background influences mutational effects, including sign epistasis and reciprocal sign epistasis.
+* Assess what additional biological measurements and evolutionary assumptions are needed to turn sequence-to-expression predictions into evolutionary predictions.
+
+<!-- ## Biological Networks
 
 * Protein interaction and metabolic networks
 * databases and online resources for different types of pathway and interaction
@@ -157,7 +165,7 @@ just because of higher likelihood?
 * community (module) detection
 * cliques
 * motifs, graph representations of metabolic networks
-
+ -->
 
 ## Text Mining
 
